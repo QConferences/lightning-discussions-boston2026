@@ -1,4 +1,4 @@
-# lightning-discussions-boston2026
+# Lightning Discussions QCon AI Boston 2026
 
 Are you working on an interesting project and would like feedback from other attendees? Are you looking to connect about a technical challenge your company is currently facing? Has your team uncovered insights about new and exciting technologies? **Share with your peers!**
 
